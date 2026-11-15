@@ -32,3 +32,6 @@ glad.zip
 vgcore.*
 
 /sprite_face_test*
+
+# Local dmg build wrapper; holds notarization credentials.
+/build_dmg.sh
